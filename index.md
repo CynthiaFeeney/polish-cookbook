@@ -103,3 +103,6 @@ Beat egg, milk, and water together in bowl and add flour slowly to make a soft d
 - 1/2 teaspoon salt
 
 Mound flour on board and make hole in center (bowl is better). Drop eggs in hole and cut into flour with knife. Add salt and water and knead until firm. Let rest 10 minutes covered with a warm bowl. Divide dough in halves and roll thin. Cut circles with a biscuit cutter. Place a small spoonful of filing a little to one side on each round of dough. Moisten edges with water, fold over and press edges together firmly. Make sure they are well sealed together.
+
+# Cabbage Meat Filling
+Use the cabbage or sauerkraut filling recipe adding 1 cup of ground baked or cooked beef, pork, or veal. Mix well together and fry on low heat for 15 minutes. Salt and pepper to taste.
