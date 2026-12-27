@@ -106,3 +106,90 @@ Mound flour on board and make hole in center (bowl is better). Drop eggs in hole
 
 # Cabbage Meat Filling
 Use the cabbage or sauerkraut filling recipe adding 1 cup of ground baked or cooked beef, pork, or veal. Mix well together and fry on low heat for 15 minutes. Salt and pepper to taste.
+
+# Filling for Pierogi
+- 1 small head cabbage
+- 2 cups mushrooms cooked
+- 2 tablespoons sour cream
+- 1 small onion chopped fine
+- butter
+- salt and pepper
+
+Quarter cabbage and cook in salted water for 15 minutes. Drain, cool and chop fine. Saute onion in butter, and chopped mushrooms and fry 5 minutes, Add chopped cabbage and continue to fry until the flavors blend. Add sour cream and cool. (2 cups sauerkraut may be substituted for the cabbage). Rinse and chop sauerkraut. Proceed as above.
+
+# Potato & Cheese Filling
+- 3 cooked potatoes
+- 1 (3 oz.) cream cheese
+
+Chop small onion and saute in 1/4 cup butter till lightly brown. Add salt and pepper to taste. Put potatoes thru a sieve and cool. Add cream cheese, sauted onion and butter, salt and pepper. Mix with a fork till well blended.
+
+# Cheese Filling
+- 1 cup cottage cheese, dry
+- 1 egg yolk
+- 3 tablespoons sour cream
+- salt and pepper
+
+Cream cheese with egg yolk and salt and pepper. If too thick add sour cream.
+
+# Cheese Filling for Pierogi
+- 2 cups farmers cheese
+- 1 egg, beaten
+- 1 onion chopped
+- butter
+- salt and pepper
+
+Put cheese through sieve and add beaten egg. Saute chopped onion in butter (lightly browned) and cool. Add cooled onion with butter and salt and pepper to cheese and mix well with fork.
+
+# Cheese Filling
+- 1 cup dry cottage cheese
+- dash of salt
+- 1 teaspoon lemon juice
+- 1 tablespoon sugar
+- 2 egg yolks or 1 egg and 1 egg yolk
+
+Force cottage cheese through sieve. Mix with other ingredients thoroughly.
+
+# Cheese Filling
+- 1 cup cottage cheese
+- 1 (3 oz.) pkg. cream cheese
+- 1 tablespoon melted butter
+- 1 egg yolk
+- 2 tablespoons sugar
+- 1/4 teaspoon cinnamon
+
+Cream cheese with melted butter and add other ingredients and mix well.
+
+# Prune Filling
+- 1 cup prunes
+- 1 teaspoon lemon juice
+- 1 teaspoon sugar
+
+Cook prunes with sugar and lemon juice. When cooled remove stones and fill pierogi.
+
+# Fresh Berries Filling
+Blueberries, strawberries, raspberries. Sugar fruit at least half hour before using.
+
+# Apple Filling
+- 4 to 6 apples
+- 1/2 cup sugar
+- 1/2 teaspoon cinnamon
+
+Peel apples and put thru coarse blade of grinder. Mix with sugar and cinnamon. Fill pierogi. Apple filling is also good to chop apples fine and add sugar, cinnamon, dash of butter and lemon juice, saute in frying pan till apples are soft. Cool thoroughly before using.
+
+# Lazy Pierogi
+- 1 lb. Farmer's cottage cheese (put through a sieve)
+- 2 eggs well beaten
+- 1/2 teaspoon salt
+- 1 tablespoon melted butter
+- 1 tablespoon sugar
+- 1 cup sifted flour
+
+Mix all ingredients. Flour your pastry board well and make a roll of dough about 2 inches in diameter. Cut into 1/2 or 3/4 inch pieces. Cook in salted boiling water. When pieces come to the top, they are done (about 5 minutes). Remove from water with a perforated spoon and place on a platter. Serve with melted butter, slightly browned for extra flavor.
+
+# Homemade Kluski Noodles
+- 1 beaten egg
+- 1/2 teaspoon salt
+- 2 tablespoons milk or cream
+- 1 cup flour
+
+Mix egg, salt and cream; add flour slowly to make a stiff dough. Knead till smooth. Sprinkle flour on board, roll dough thin. Let stand 20 minutes. Cut into strips with sharp knife, then slice small pieces like kluski. Cook in boiling salted water and drain. Serve with chicken broth or just buttered.
